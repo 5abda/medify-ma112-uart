@@ -1,0 +1,92 @@
+[
+  {
+    "label": "power",
+    "packets": [
+      {
+        "time": 1797556538.2969,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556538.7971,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa55"
+      },
+      {
+        "time": 1797556539.2974,
+        "hex": "00ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556539.7978,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556540.2983,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403"
+      },
+      {
+        "time": 1797556540.7988,
+        "hex": "aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556541.2993,
+        "hex": "aa55807faa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556541.7998,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556542.3001,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500"
+      },
+      {
+        "time": 1797556542.8003,
+        "hex": "ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556543.3006,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556543.801,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      }
+    ]
+  },
+  {
+    "label": "power again (to turn off)",
+    "packets": [
+      {
+        "time": 1797556554.305,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556554.8054,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556555.3059,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556555.8062,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa55"
+      },
+      {
+        "time": 1797556556.3064,
+        "hex": "00ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa550403aa550403aa558483aa550403aa550403aa550403aa550403aa550403"
+      },
+      {
+        "time": 1797556556.8067,
+        "hex": "aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa550403aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556557.3071,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      },
+      {
+        "time": 1797556557.8076,
+        "hex": "aa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ffaa5500ff"
+      }
+    ]
+  }
+]
